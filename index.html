@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armazém Digital — Código, Contexto & Impacto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__logo">&lt;armazém.digital /&gt;</div>
+        <div class="nav__tagline">Full-Stack Developer · 2026</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero__grid-bg"></div>
+        <div class="hero__bg-shape hero__bg-shape--1"></div>
+        <div class="hero__bg-shape hero__bg-shape--2"></div>
+        <div class="hero__bg-shape hero__bg-shape--3"></div>
+
+        <!-- Floating code decoration -->
+        <div class="hero__code-float hero__code-float--1">
+            <span class="code-kw">const</span> <span class="code-var">portfolio</span> = <span class="code-fn">createExperience</span>();
+        </div>
+        <div class="hero__code-float hero__code-float--2">
+            <span class="code-kw">await</span> <span class="code-fn">deploy</span>(<span class="code-str">'production'</span>);
+        </div>
+        <div class="hero__code-float hero__code-float--3">
+            <span class="code-comment">// onde código encontra propósito</span>
+        </div>
+
+        <div class="hero__container">
+            <div class="hero__tag">
+                <span class="hero__tag-line"></span>
+                <span>Armazém Digital · 2026</span>
+            </div>
+            <h1 class="hero__title">
+                <span class="hero__line"><span class="hero__line-inner">Eu não apenas</span></span>
+                <span class="hero__line"><span class="hero__line-inner"><em>codifico</em>.</span></span>
+                <span class="hero__line"><span class="hero__line-inner">Eu construo</span></span>
+                <span class="hero__line"><span class="hero__line-inner">experiências <em>digitais</em>.</span></span>
+            </h1>
+            <p class="hero__subtitle">Gastronomia, motos, assistência social e infraestrutura tech. Quatro landing pages que provam: bom código se adapta a qualquer contexto.</p>
+
+            <!-- Terminal-style element -->
+            <div class="hero__terminal">
+                <div class="terminal__bar">
+                    <span class="terminal__dot terminal__dot--red"></span>
+                    <span class="terminal__dot terminal__dot--yellow"></span>
+                    <span class="terminal__dot terminal__dot--green"></span>
+                    <span class="terminal__bar-title">~/portfolio</span>
+                </div>
+                <div class="terminal__body">
+                    <span class="terminal__prompt">$</span>
+                    <span class="terminal__text" id="typingText"></span>
+                    <span class="terminal__cursor">|</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__scroll-hint">
+            <span>Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Strip -->
+    <section class="stack-strip">
+        <div class="stack-strip__inner">
+            <span class="stack-strip__item">HTML5</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">CSS3</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">JavaScript</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">React</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">Node.js</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">TypeScript</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">Next.js</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">Tailwind</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">Figma</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">Git</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">APIs REST</span>
+            <span class="stack-strip__dot">·</span>
+            <span class="stack-strip__item">UI/UX</span>
+        </div>
+    </section>
+
+    <!-- Perspective Selector -->
+    <section class="perspective" id="perspective">
+        <div class="perspective__container">
+            <span class="perspective__eyebrow">// mude a lente</span>
+            <h2 class="perspective__heading">Escolha uma perspectiva</h2>
+            <div class="perspective__selector">
+                <div class="perspective__options" id="perspectiveOptions">
+                    <button class="perspective__btn active" data-perspective="impacto">
+                        <span class="perspective__btn-number">01</span>
+                        <span class="perspective__btn-text">Impacto</span>
+                    </button>
+                    <button class="perspective__btn" data-perspective="inovacao">
+                        <span class="perspective__btn-number">02</span>
+                        <span class="perspective__btn-text">Inovação</span>
+                    </button>
+                    <button class="perspective__btn" data-perspective="identidade">
+                        <span class="perspective__btn-number">03</span>
+                        <span class="perspective__btn-text">Identidade</span>
+                    </button>
+                    <button class="perspective__btn" data-perspective="experiencia">
+                        <span class="perspective__btn-number">04</span>
+                        <span class="perspective__btn-text">Experiência</span>
+                    </button>
+                </div>
+                <div class="perspective__slider" id="perspectiveSlider"></div>
+            </div>
+            <p class="perspective__description" id="perspectiveDesc">
+                Como cada projeto transformou código em resultado real.
+            </p>
+        </div>
+    </section>
+
+    <!-- Project Chapters -->
+    <section class="chapters" id="chapters">
+
+        <!-- Chapter 1: Jaboticaba Café & Bistrô -->
+        <article class="chapter chapter--layout-a" id="chapter-0">
+            <div class="chapter__visual">
+                <div class="project-preview">
+                    <div class="project-preview__bar">
+                        <span class="project-preview__dot project-preview__dot--red"></span>
+                        <span class="project-preview__dot project-preview__dot--yellow"></span>
+                        <span class="project-preview__dot project-preview__dot--green"></span>
+                        <span class="project-preview__url">jaboticaba.vercel.app</span>
+                    </div>
+                    <div class="project-preview__frame">
+                        <iframe src="https://jaboticaba.vercel.app/" loading="lazy" title="Jaboticaba Café & Bistrô"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="chapter__content">
+                <div class="chapter__meta">
+                    <span class="chapter__number">01</span>
+                    <span class="chapter__divider"></span>
+                    <span class="chapter__tag">Gastronomia & Experiência</span>
+                </div>
+                <h2 class="chapter__title">Um lugar para sentir e saborear</h2>
+                <p class="chapter__micro">Landing page editorial para o Jaboticaba Café &amp; Bistrô — gastronomia amazônica, coquetelaria autoral e uma atmosfera natural traduzida em navegação sensorial.</p>
+                <div class="chapter__stack">
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">Responsive</span>
+                    <span class="badge">UI Design</span>
+                </div>
+                <a href="https://jaboticaba.vercel.app/" class="chapter__cta" target="_blank" rel="noopener">
+                    <span class="chapter__cta-text">Explorar projeto</span>
+                    <span class="chapter__cta-arrow">→</span>
+                </a>
+            </div>
+        </article>
+
+        <!-- Chapter 2: Vieira Motos -->
+        <article class="chapter chapter--layout-b" id="chapter-1">
+            <div class="chapter__content">
+                <div class="chapter__meta">
+                    <span class="chapter__number">02</span>
+                    <span class="chapter__divider"></span>
+                    <span class="chapter__tag">Motos & Adrenalina</span>
+                </div>
+                <h2 class="chapter__title">Sinta a adrenalina sobre duas rodas</h2>
+                <p class="chapter__micro">Landing page para a Vieira Motos — catálogo com filtros por categoria, fichas técnicas, galeria imersiva e CTA para WhatsApp. Mais que uma loja: atitude em código.</p>
+                <div class="chapter__stack">
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">Animações</span>
+                    <span class="badge">Responsivo</span>
+                </div>
+                <a href="https://vieira-motos.vercel.app/" class="chapter__cta" target="_blank" rel="noopener">
+                    <span class="chapter__cta-text">Explorar projeto</span>
+                    <span class="chapter__cta-arrow">→</span>
+                </a>
+            </div>
+            <div class="chapter__visual">
+                <div class="project-preview">
+                    <div class="project-preview__bar">
+                        <span class="project-preview__dot project-preview__dot--red"></span>
+                        <span class="project-preview__dot project-preview__dot--yellow"></span>
+                        <span class="project-preview__dot project-preview__dot--green"></span>
+                        <span class="project-preview__url">vieira-motos.vercel.app</span>
+                    </div>
+                    <div class="project-preview__frame">
+                        <iframe src="https://vieira-motos.vercel.app/" loading="lazy" title="Vieira Motos"></iframe>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- Chapter 3: Assistência Social -->
+        <article class="chapter chapter--layout-a" id="chapter-2">
+            <div class="chapter__visual">
+                <div class="project-preview">
+                    <div class="project-preview__bar">
+                        <span class="project-preview__dot project-preview__dot--red"></span>
+                        <span class="project-preview__dot project-preview__dot--yellow"></span>
+                        <span class="project-preview__dot project-preview__dot--green"></span>
+                        <span class="project-preview__url">social-worker-umber.vercel.app</span>
+                    </div>
+                    <div class="project-preview__frame">
+                        <iframe src="https://social-worker-umber.vercel.app/" loading="lazy" title="Assistência Social"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="chapter__content">
+                <div class="chapter__meta">
+                    <span class="chapter__number">03</span>
+                    <span class="chapter__divider"></span>
+                    <span class="chapter__tag">Assistência Social</span>
+                </div>
+                <h2 class="chapter__title">Escuta ativa traduzida em interface</h2>
+                <p class="chapter__micro">Site profissional para assistente social — serviços de orientação, laudos, mediação familiar e acolhimento. Cada seção pensada para transmitir confiança e cuidado humano.</p>
+                <div class="chapter__stack">
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">Acessibilidade</span>
+                    <span class="badge">UX Writing</span>
+                </div>
+                <a href="https://social-worker-umber.vercel.app/" class="chapter__cta" target="_blank" rel="noopener">
+                    <span class="chapter__cta-text">Explorar projeto</span>
+                    <span class="chapter__cta-arrow">→</span>
+                </a>
+            </div>
+        </article>
+
+        <!-- Chapter 4: Nexus — Infraestrutura Tech -->
+        <article class="chapter chapter--layout-b" id="chapter-3">
+            <div class="chapter__content">
+                <div class="chapter__meta">
+                    <span class="chapter__number">04</span>
+                    <span class="chapter__divider"></span>
+                    <span class="chapter__tag">Infraestrutura & Cloud</span>
+                </div>
+                <h2 class="chapter__title">Arquitetura que escala sob pressão</h2>
+                <p class="chapter__micro">Landing page para empresa de infra digital — cloud, cibersegurança, DevOps e data engineering. Cases com métricas reais: 99.99% uptime, zero-downtime migration, 10TB/dia.</p>
+                <div class="chapter__stack">
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">Animações</span>
+                    <span class="badge">Dark UI</span>
+                </div>
+                <a href="https://portfolio1-fawn-psi.vercel.app/" class="chapter__cta" target="_blank" rel="noopener">
+                    <span class="chapter__cta-text">Explorar projeto</span>
+                    <span class="chapter__cta-arrow">→</span>
+                </a>
+            </div>
+            <div class="chapter__visual">
+                <div class="project-preview">
+                    <div class="project-preview__bar">
+                        <span class="project-preview__dot project-preview__dot--red"></span>
+                        <span class="project-preview__dot project-preview__dot--yellow"></span>
+                        <span class="project-preview__dot project-preview__dot--green"></span>
+                        <span class="project-preview__url">portfolio1-fawn-psi.vercel.app</span>
+                    </div>
+                    <div class="project-preview__frame">
+                        <iframe src="https://portfolio1-fawn-psi.vercel.app/" loading="lazy" title="Nexus Infraestrutura"></iframe>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- Closing Section -->
+    <section class="closing" id="closing">
+        <div class="closing__container">
+            <div class="closing__decoration">
+                <span class="closing__bracket">{</span>
+            </div>
+            <p class="closing__text">
+                O próximo <em>commit</em> ainda não foi escrito —<br>
+                mas a arquitetura que o sustenta já existe.<br>
+                <em>Cada projeto é um merge entre visão e execução.</em>
+            </p>
+            <div class="closing__line"></div>
+            <div class="closing__terminal">
+                <span class="terminal__prompt">$</span> git log --oneline -1<br>
+                <span class="code-str">→ "pronto para o próximo desafio"</span>
+            </div>
+            <span class="closing__credit">Desenvolvido com propósito · 2026</span>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
